@@ -1,0 +1,80 @@
+body{
+    font-family:Arial, sans-serif;
+}
+
+.logo{
+    font-family: cursive;
+    font-size: 40px;
+}
+
+.hero-section{
+    background: black;
+    min-height:100vh;
+    background: url(public/hero-bg.jpg) ;
+    background-position: center;
+    background-size: cover;
+
+}
+.navbar-nav .nav-link{
+    color:#fff;
+}
+.navbar-nav .nav-link:hover{
+    color: #ffbe33;
+}
+
+
+.hero-section h1,
+h2,
+h3,
+h5{
+    font-family:  cursive;
+}
+
+.hero-section h1,
+.hero-section p{
+    color:white;
+}
+
+p,
+a,
+button,
+ .btn{
+    font-family: Arial,  sans-serif;
+}
+
+
+#about{
+    background: #222831;
+}
+
+.map-popup{
+    position: absolute;
+    top:5%;
+    left:5%;
+    background: white;
+    border-radius: 8px;
+    width:75%;
+}
+
+iframe{
+    border-radius: 10px;
+}
+
+.social-btn{
+    width:42px;
+    height:42px;
+    padding:8px;
+}
+
+.social-btn:hover{
+    background: #ffbe33 !important; 
+    color:#fff;
+}
+
+
+.card-m img{
+    transition: 0.3s ease;
+}
+.card-m img:hover{
+    transform: scale(1.08);
+}
